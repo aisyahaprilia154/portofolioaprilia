@@ -163,7 +163,7 @@ html[data-wipe]::view-transition-new(theme-symbol) { animation:icon-out .11s .11
 }
 @media(max-aspect-ratio:6/5),(max-width:700px) {
   .hero-intro { top:clamp(102px,14svh,158px); bottom:auto; left:0; width:100%; max-width:none; text-align:center; pointer-events:none }
-  .hero-portrait { inset:22% 0 0; width:118vw; left:-9vw }
+  .hero-portrait { inset:26% 0 0; width:90vw; max-width:520px }
   .hero-type { top:26%; translate:none }
   .name-row { display:block; font-size:clamp(72px,17svh,28vw); line-height:1.01 }
   .name-track { -webkit-text-stroke:1px color-mix(in srgb,var(--ink) 72%,transparent) }
@@ -248,7 +248,7 @@ html[data-wipe]::view-transition-new(theme-symbol) { animation:icon-out .11s .11
   .archive-link { font-size:.75rem; white-space:nowrap; gap:2px; margin:0 }
   .archive-link svg { width:15px }
   .deck { --print:79% }
-  .deck-card { aspect-ratio:1.14 }
+  .deck-card { aspect-ratio:16/9 }
   .deck-edge { width:calc((100% - var(--print))/2 + 12px) }
   .deck-edge.left { left:-10px }
   .deck-edge.right { right:-10px }
@@ -714,7 +714,7 @@ body:has(.muse-viewer[open]) { overflow:hidden }
   .muse-total { font-size:10px }
   .muse-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:25px 12px }
   .muse-grid figure,.muse-grid figure:nth-child(-n+2) { grid-column:span 1 }
-  .muse-grid figure:first-child { grid-column:span 2 }
+  .muse-grid figure:first-child { grid-column:span 1 }
   .muse-grid figure:nth-child(2) { padding-top:0 }
   .muse-grid figcaption { font-size:10px }
   .muse-grid figure:first-child .muse-image { aspect-ratio:3/4 }
@@ -803,4 +803,43 @@ body:has(.muse-viewer[open]) { overflow:hidden }
   .contact-finale-bottom { flex-direction:column; align-items:stretch; gap:30px }
   .contact-destinations { width:100% }
   .contact-signature { font-size:10px }
+}
+
+/* Phone layout: bounded photographs and comfortable reading widths. */
+@media (max-width:600px) {
+  .shell { width:calc(100% - 36px) }
+  .hero-frame { height: min(760px, 90svh); min-height:560px }
+  .hero-intro { top:100px; bottom:auto; left:24px; right:24px; max-width:none; text-align:left }
+  .hero-role { max-width:28ch; line-height:1.6 }
+  .hero-portrait { inset:210px 0 0; width:88%; max-width:380px; transform:none !important }
+  .hero-portrait img { object-position:center bottom }
+  .hero-type { top:55% }
+  .name-row { font-size:24vw }
+  .motion-switch { top:auto; bottom:18px; left:18px; z-index:3 }
+  .scroll-cue { top:auto; bottom:18px; right:18px; z-index:3 }
+  .nav-bar { padding-inline:0 }
+  .section-heading { align-items:flex-start; flex-wrap:wrap }
+  .section-heading h2 { font-size:clamp(32px,9vw,44px); line-height:1.1 }
+  .deck { --print:86% }
+  .deck-card { aspect-ratio:16/9 }
+  .deck-info { gap:16px }
+  .timeline-card,.timeline-card.has-photo,.timeline-card.has-album,
+  .timeline-compact .timeline-card,.timeline-compact .timeline-card.has-photo,.timeline-compact .timeline-card.has-album { padding:20px }
+  .timeline-heading h3 { font-size:21px }
+  .timeline-story { font-size:14px; line-height:1.7 }
+  .experience-album { width:100%; max-width:320px; margin-inline:auto }
+  .album-stack { aspect-ratio:4/3; max-height:230px }
+  .album-toolbar { gap:10px; flex-wrap:wrap }
+  .training-photo,.certificate-photo { max-width:320px }
+  .muse-grid figure:first-child .muse-image,.muse-image { aspect-ratio:3/4 }
+  .muse-grid { gap:20px 12px }
+  .muse-grid figure { min-width:0 }
+  .muse-heading h2 { font-size:42px }
+  .muse-navigation>div { gap:12px; flex-wrap:wrap }
+  .muse-viewer-image { min-height:0 }
+  .about-copy dl { grid-template-columns:1fr 1fr }
+  .about-copy dl>div:last-child { grid-column:1/-1 }
+  .focus-list { grid-template-columns:1fr }
+  .contact-finale h2 { font-size:clamp(48px,14vw,72px) }
+  .contact-signature { flex-wrap:wrap }
 }
