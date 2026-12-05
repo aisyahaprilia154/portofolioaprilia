@@ -1,8 +1,10 @@
+
+import { SkeletonImage } from "./skeleton-image";
 import type { Project } from "../content/portfolio";
 
 export function ProjectArt({ project }: { project: Project }) {
   if (project.image) {
-    return <div className={project.kind === "learning" ? "project-art learning-photo" : "project-art"}><img src={project.image} alt={project.imageAlt ?? project.title} loading="lazy" /></div>;
+    return <div className={project.kind === "learning" ? "project-art learning-photo" : "project-art"}><SkeletonImage src={project.image} alt={project.imageAlt ?? project.title} loading="lazy" /></div>;
   }
 
   return (

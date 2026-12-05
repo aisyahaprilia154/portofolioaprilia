@@ -1,5 +1,7 @@
 "use client";
 
+import { SkeletonImage } from "./skeleton-image";
+
 import Image from "next/image";
 import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
@@ -48,7 +50,7 @@ export function ModelGallery() {
               <button className="muse-image" aria-label={"Open portrait " + (i+1) + " · " + photo.series}
                 onClick={() => {setActive(i); dialog.current?.showModal();}}>
                 <Image src={photo.src} alt={photo.alt} width={854} height={1280}
-                  sizes="(max-width: 600px) 46vw, (max-width: 960px) 45vw, 550px"/>
+                  className="skeleton-image" onLoad={event => {event.currentTarget.dataset.imageState="ready";}} onError={event => {event.currentTarget.dataset.imageState="error";}} sizes="(max-width: 600px) 46vw, (max-width: 960px) 45vw, 550px"/>
                 <span className="muse-open"><Plus size={22}/></span>
               </button>
               <figcaption><span>{photo.series}</span><span>{number(i+1)}</span></figcaption>
@@ -72,7 +74,7 @@ export function ModelGallery() {
         <motion.div className="muse-viewer-image" onPanEnd={(_,info) => {
           if(Math.abs(info.offset.x)>45&&Math.abs(info.offset.x)>Math.abs(info.offset.y))move(info.offset.x<0?1:-1);
         }}>
-          <img src={current.src} alt={current.alt} draggable={false}/>
+          <SkeletonImage src={current.src} alt={current.alt} draggable={false}/>
         </motion.div>
         <div className="muse-viewer-bottom">
           <span>{current.series}</span>

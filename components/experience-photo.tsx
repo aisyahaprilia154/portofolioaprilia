@@ -1,4 +1,6 @@
 "use client";
+
+import { SkeletonImage } from "./skeleton-image";
 import {useRef,useState} from "react";
 import {motion,useReducedMotion} from "framer-motion";
 import {ArrowLeft,ArrowRight,Maximize2,X} from "lucide-react";
@@ -25,7 +27,7 @@ export function ExperiencePhoto({src,photos,title}:{src?:string;photos?:string[]
           style={{zIndex:count-depth}}
           animate={{x:depth===0?0:depth===1?9:-7,y:depth===0?0:-6,rotate:depth===0?0:depth===1?4:-4,scale:depth===0?1:.96,opacity:depth<3?1:0}}
           transition={{duration:reduce?0:.55,ease:[.22,1,.36,1]}}>
-          <img src={image} alt={title+" · photo "+(i+1)} loading="lazy" draggable={false}/>
+          <SkeletonImage src={image} alt={title+" · photo "+(i+1)} loading="lazy" draggable={false}/>
         </motion.div>
       })}
       <button className="album-hit" aria-label={(count>1?"Show next photo · ":"View photo · ")+title}
@@ -34,7 +36,7 @@ export function ExperiencePhoto({src,photos,title}:{src?:string;photos?:string[]
     <div className="album-toolbar">{controls}<button className="album-expand" aria-label={"View full album · "+title} onClick={()=>dialog.current?.showModal()}><Maximize2 size={14}/>View full image</button></div>
     <dialog className="photo-dialog" ref={dialog} aria-label={title} onClick={e=>{if(e.target===e.currentTarget)dialog.current?.close()}}>
       <button className="photo-close" autoFocus aria-label="Close image" onClick={()=>dialog.current?.close()}><X/></button>
-      <img src={images[index]} alt={title+" · full photo "+(index+1)}/>
+      <SkeletonImage src={images[index]} alt={title+" · full photo "+(index+1)}/>
       <p>{title}</p>{controls}
     </dialog>
   </div>;

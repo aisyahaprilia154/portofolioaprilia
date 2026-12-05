@@ -881,3 +881,32 @@ body:has(.muse-viewer[open]) { overflow:hidden }
   .return-top { bottom:calc(16px + env(safe-area-inset-bottom)); right:16px }
 }
 body:has(.photo-dialog[open]) { overflow:hidden }
+
+/* Shared feedback for pointer, keyboard and touch interaction. */
+button,.button,.muse-image,.role-path {
+  transition: background-color .2s, color .2s, border-color .2s, box-shadow .22s, transform .22s;
+}
+button:active,.button:active { transform:scale(.96) }
+button:focus-visible,.button:focus-visible { outline:2px solid var(--accent); outline-offset:4px }
+.timeline-card,.credential,.digital-card {
+  transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s,border-color .28s;
+}
+@media (hover:hover) and (pointer:fine) {
+  button:hover { background-color:color-mix(in srgb,var(--accent) 8%,transparent) }
+  .timeline-card:hover,.credential:hover,.digital-card:hover {
+    transform:translateY(-4px); border-color:color-mix(in srgb,var(--accent) 40%,var(--line));
+    box-shadow:0 12px 28px -18px color-mix(in srgb,var(--accent) 40%,transparent);
+  }
+  .role-path:hover { transform:translateX(4px) }
+  .button:hover { box-shadow:0 7px 18px -10px var(--accent) }
+}
+.skeleton-image:not([data-image-state="ready"]):not([data-image-state="error"]) {
+  color:transparent;
+  background:linear-gradient(105deg,var(--photo) 25%,var(--surface) 45%,var(--photo) 65%);
+  background-size:250% 100%; animation:photo-shimmer 1.6s linear infinite;
+}
+@keyframes photo-shimmer { from { background-position:140% 0 } to { background-position:-100% 0 } }
+@media (prefers-reduced-motion:reduce) {
+  button:active,.button:active,.timeline-card:hover,.credential:hover,.digital-card:hover,.role-path:hover { transform:none }
+  .skeleton-image { animation:none !important }
+}
