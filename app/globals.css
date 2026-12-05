@@ -910,3 +910,19 @@ button:focus-visible,.button:focus-visible { outline:2px solid var(--accent); ou
   button:active,.button:active,.timeline-card.timeline-card:hover,.credential:hover,.digital-card:hover,.role-path:hover { transform:none }
   .skeleton-image { animation:none !important }
 }
+.contact-actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px }
+.contact-copy { color:#f6f1f3; border:1px solid #6a5160; border-radius:6px; padding:14px 18px; min-height:50px }
+.contact-feedback { flex-basis:100%; min-height:22px; color:#d9cfd5; font-size:12px; line-height:1.6 }
+.contact-destinations a { transition:background-color .2s,padding .25s,color .2s }
+.contact-destinations a svg { transition:transform .25s }
+.contact-destinations a:active { background:#ffffff12 }
+.contact-finale :is(a,button):focus-visible { outline:2px solid #dcabca; outline-offset:5px }
+@media (hover:hover) and (pointer:fine) {
+  .contact-destinations a:hover { padding-inline:12px; background:#ffffff08 }
+  .contact-destinations a:hover svg { transform:translate(3px,-3px) }
+  .contact-copy:hover { background:#ffffff12; border-color:#dcabca }
+  .contact-button:hover svg { transform:rotate(-10deg) scale(1.12) }
+}
+.contact-button svg { transition:transform .2s }
+@media(max-width:600px) { .contact-copy { width:100% } }
+@media(prefers-reduced-motion:reduce) { .contact-destinations a:hover svg,.contact-button:hover svg { transform:none } }

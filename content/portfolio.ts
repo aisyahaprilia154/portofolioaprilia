@@ -121,7 +121,7 @@ export const portfolio: Portfolio = {
     {
       "id": "tech",
       "label": "Technology",
-      "detail": "Computer Engineering · Web & GIS",
+      "detail": "Computer Engineering",
       "url": "#experience-pertamina"
     },
     {

@@ -51,9 +51,16 @@ export function HeroScene({ title, portrait, children }: { title: string; portra
 }
 
 export function ContactAction() {
+  const [feedback, setFeedback] = useState("");
   const instagram = portfolio.social.find(link => link.label === "Instagram");
   if (!instagram) return null;
-  return <a className="button contact-button" href={instagram.url} target="_blank" rel="noopener noreferrer" aria-label="Send a message on Instagram @aaprilia.c">
+  return <div className="contact-actions"><a className="button contact-button" href={instagram.url} target="_blank" rel="noopener noreferrer" aria-label="Send a message on Instagram @aaprilia.c">
     <MessageCircle size={18} aria-hidden="true"/> Send a message
-  </a>;
+  </a>
+    <button type="button" className="contact-copy" onClick={async () => {
+      try { await navigator.clipboard.writeText("@aaprilia.c"); setFeedback("Instagram username copied."); }
+      catch { setFeedback("Find me on Instagram at @aaprilia.c."); }
+    }}>Copy @aaprilia.c</button>
+    <p className="contact-feedback" role="status" aria-live="polite">{feedback || "Let's connect on Instagram."}</p>
+  </div>;
 }
