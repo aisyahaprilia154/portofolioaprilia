@@ -258,10 +258,6 @@ export const portfolio: Portfolio = {
         "WebGIS"
       ],
       "links": [
-        {
-          "label": "Explore WebGIS Sinergi",
-          "url": "#experience-pertamina"
-        }
       ],
       "photos": [
         "/images/albums/07.webp",
@@ -350,10 +346,6 @@ export const portfolio: Portfolio = {
       ],
       "links": [
         {
-          "label": "Explore SugarBridge",
-          "url": "#experience-sugarbridge-lead"
-        },
-        {
           "label": "Photo courtesy of BEM FT Undip",
           "url": "https://ft.undip.ac.id/wp-content/uploads/SugarBridge-BEM-FT-Undip-2026.webp"
         }
@@ -393,10 +385,6 @@ export const portfolio: Portfolio = {
         "Helped the EduTech team bring a Smart Digital Classroom and interactive learning materials to SDN Kebondowo 3, supporting teachers and students with digital tools."
       ],
       "links": [
-        {
-          "label": "Explore EduTech",
-          "url": "#experience-edutech-team"
-        }
       ],
       "photos": [
         "/images/albums/11.webp",

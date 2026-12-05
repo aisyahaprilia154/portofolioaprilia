@@ -67,10 +67,10 @@ h1, h2, h3 { letter-spacing: -.055em; font-weight: 680; line-height: 1.06; }
 .nav-bar {
   pointer-events:auto; position:relative; margin:auto; width:min(94%,1200px); min-height:78px;
   display:flex; align-items:center; justify-content:space-between; padding:10px 26px;
-  background:transparent; border-radius:18px; box-shadow:none;
+  background:var(--surface); border:1px solid var(--line); border-radius:18px; box-shadow:0 6px 24px #21122112;
   transition:min-height .35s, transform .35s, padding .35s;
 }
-[data-compact=true] .nav-bar { min-height:62px; padding-block:6px; transform:translateY(-9px); box-shadow:none }
+[data-compact=true] .nav-bar { min-height:62px; padding-block:6px; transform:translateY(-9px); box-shadow:0 6px 24px #21122120 }
 .nav-bar .wordmark,.nav-links,.nav-actions { display:flex; align-items:center }
 .nav-bar .wordmark { gap:13px; text-transform:uppercase; font-size:14px; letter-spacing:.21em; font-weight:700 }
 .nav-links { gap:clamp(14px,2.1vw,36px) }
@@ -817,7 +817,7 @@ body:has(.muse-viewer[open]) { overflow:hidden }
   .name-row { font-size:24vw }
   .motion-switch { top:auto; bottom:18px; left:18px; z-index:3 }
   .scroll-cue { top:auto; bottom:18px; right:18px; z-index:3 }
-  .nav-bar { padding-inline:0 }
+  .nav-bar { padding-inline:12px }
   .section-heading { align-items:flex-start; flex-wrap:wrap }
   .section-heading h2 { font-size:clamp(32px,9vw,44px); line-height:1.1 }
   .deck { --print:86% }
