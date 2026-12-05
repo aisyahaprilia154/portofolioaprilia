@@ -677,6 +677,7 @@ export const portfolio: Portfolio = {
       "issuer": "Google Digital Academy (Skillshop)",
       "issued": "January 2025",
       "expired": "January 2026",
+      "photo": "/images/certificates/google-performance-ads.webp",
       "credentialId": "129390929"
     },
     {
@@ -684,22 +685,26 @@ export const portfolio: Portfolio = {
       "issuer": "Google Digital Academy (Skillshop)",
       "issued": "January 2025",
       "expired": "January 2026",
+      "photo": "/images/certificates/google-conversion-optimization.webp",
       "credentialId": "129386435"
     },
     {
       "title": "Classical Cryptography",
       "issuer": "Cyber Academy Indonesia",
       "issued": "January 2025",
+      "photo": "/images/certificates/classical-cryptography.webp",
       "credentialId": "CCFB01101250085"
     },
     {
       "title": "Introduction to Information Security",
       "issuer": "Cyber Academy Indonesia",
       "issued": "January 2025",
+      "photo": "/images/certificates/information-security.webp",
       "credentialId": "PKMI01101250084"
     },
     {
       "title": "IT Essentials",
+      "photo": "/images/certificates/cisco-it-essentials.webp",
       "issuer": "Cisco Networking Academy",
       "issued": "December 2024",
       "detail": "Offered through Computer Engineering at Diponegoro University, covering mobile devices and computer hardware installation."
@@ -715,6 +720,7 @@ export const portfolio: Portfolio = {
     },
     {
       "title": "Certificate of Appreciation",
+      "photo": "/images/certificates/osis-appreciation.webp",
       "issuer": "SMKN 2 Semarang",
       "issued": "January 2021",
       "expired": "January 2023",
