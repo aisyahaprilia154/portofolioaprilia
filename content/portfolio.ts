@@ -249,6 +249,7 @@ export const portfolio: Portfolio = {
   "experience": [
     {
       "id": "tutor-teacher",
+      "photo": "/images/experience/tutor-home-visit.webp",
       "group": "teaching",
       "organization": "Private home-visit tutoring",
       "role": "Tutor & Teacher",
@@ -402,6 +403,8 @@ export const portfolio: Portfolio = {
       "links": [
       ],
       "photos": [
+        "/images/experience/edutech-school-visit.webp",
+        "/images/experience/edutech-school-team.webp",
         "/images/albums/11.webp",
         "/images/albums/05.webp"
       ]
