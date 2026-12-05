@@ -843,3 +843,41 @@ body:has(.muse-viewer[open]) { overflow:hidden }
   .contact-finale h2 { font-size:clamp(48px,14vw,72px) }
   .contact-signature { flex-wrap:wrap }
 }
+
+/* Mobile reading rhythm and touch controls. */
+@media (max-width:600px) {
+  .hero-frame { height: min(680px, 88svh); min-height:560px }
+  .hero-portrait { inset:175px 0 0 }
+  .hero-type { top:49% }
+  .hero h1 { font-size:12px; letter-spacing:.12em }
+  .hero-role { font-size:13px }
+  #proyek { min-height:0; padding-top:64px; padding-bottom:64px }
+  .expertise,.muse-section { padding-top:72px; padding-bottom:56px }
+  .timeline-heading { gap:8px }
+  .timeline-organization { font-size:13px }
+  .timeline-story { font-size:15px; line-height:1.75 }
+  .album-toolbar button,.album-controls button,.role-controls button,
+  .deck-controls button { min-width:44px; min-height:44px }
+  .album-toolbar { margin-top:12px; align-items:center }
+  .album-expand { font-size:12px }
+  .muse-navigation { align-items:flex-start; gap:14px }
+  .muse-navigation>div { width:100%; gap:6px }
+  .muse-navigation button { min-height:44px; padding:8px 10px; border:1px solid var(--line); border-radius:24px; font-size:11px }
+  .muse-navigation button[aria-pressed=true] { background:var(--accent); color:var(--surface); border-color:var(--accent) }
+  .muse-heading h2 { font-size:40px }
+  .muse-intro p { font-size:15px; line-height:1.7 }
+  .muse-more { margin-top:26px }
+  .muse-more button { width:100%; gap:12px }
+  .about-copy>p { font-size:15px; line-height:1.8 }
+  .about-copy dl { gap:16px }
+  .role-path { padding-block:22px }
+  .contact-finale { padding-top:64px }
+  .contact-finale h2 { margin-bottom:30px }
+  .contact-finale .contact-button { width:100% }
+  .contact-invitation { font-size:16px }
+  .muse-viewer { border-radius:14px }
+  .photo-dialog { max-width:calc(100vw - 20px); max-height:calc(100dvh - 20px); overflow:auto }
+  .photo-dialog>img { max-height:65dvh; width:100%; object-fit:contain }
+  .return-top { bottom:calc(16px + env(safe-area-inset-bottom)); right:16px }
+}
+body:has(.photo-dialog[open]) { overflow:hidden }
