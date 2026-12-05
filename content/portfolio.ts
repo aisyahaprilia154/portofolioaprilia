@@ -304,6 +304,7 @@ export const portfolio: Portfolio = {
     },
     {
       "id": "arsip",
+      "links": [{"label": "View internship certificate", "url": "/documents/archives-library-internship-certificate.pdf"}],
       "group": "industry",
       "organization": "Dinas Kearsipan dan Perpustakaan Provinsi Central Java",
       "role": "Archives & Library Intern",
