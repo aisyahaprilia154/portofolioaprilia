@@ -893,7 +893,7 @@ button:focus-visible,.button:focus-visible { outline:2px solid var(--accent); ou
 }
 @media (hover:hover) and (pointer:fine) {
   button:hover { background-color:color-mix(in srgb,var(--accent) 8%,transparent) }
-  .timeline-card:hover,.credential:hover,.digital-card:hover {
+  .timeline-card.timeline-card:hover,.credential:hover,.digital-card:hover {
     transform:translateY(-4px); border-color:color-mix(in srgb,var(--accent) 40%,var(--line));
     box-shadow:0 12px 28px -18px color-mix(in srgb,var(--accent) 40%,transparent);
   }
@@ -907,6 +907,6 @@ button:focus-visible,.button:focus-visible { outline:2px solid var(--accent); ou
 }
 @keyframes photo-shimmer { from { background-position:140% 0 } to { background-position:-100% 0 } }
 @media (prefers-reduced-motion:reduce) {
-  button:active,.button:active,.timeline-card:hover,.credential:hover,.digital-card:hover,.role-path:hover { transform:none }
+  button:active,.button:active,.timeline-card.timeline-card:hover,.credential:hover,.digital-card:hover,.role-path:hover { transform:none }
   .skeleton-image { animation:none !important }
 }
