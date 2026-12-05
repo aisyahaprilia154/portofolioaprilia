@@ -86,7 +86,7 @@ type Portfolio = {
   resume?: string;
   social: Source[];
   skills: SkillGroup[];
-  experience: (TimelineEntry & {group: "industry" | "community" | "teaching"})[];
+  experience: (TimelineEntry & {group: "industry" | "community" | "teaching" | "funding"})[];
   speaking: TimelineEntry[];
   creative: TimelineEntry[];
   education: ProfileEntry[];
@@ -419,7 +419,7 @@ export const portfolio: Portfolio = {
     },
     {
       "id": "aksara-mahasiswa-2026",
-      "group": "community",
+      "group": "funding",
       "organization": "BEM Fakultas Teknik Universitas Diponegoro",
       "role": "Information & Communication Division · Aksara Mahasiswa 2026",
       "unit": "Lolos Pendanaan DPPM BIMA · Mahasiswa Berdampak",

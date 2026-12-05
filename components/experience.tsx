@@ -44,6 +44,7 @@ function Timeline({ entries, compact = false }: { entries: TimelineEntry[]; comp
 }
 
 export function Experience() {
+  const funding = portfolio.experience.filter(entry => entry.group === "funding");
   const teaching = portfolio.experience.filter(entry => entry.group === "teaching");
   const industry = portfolio.experience.filter(entry => entry.group === "industry");
   const community = portfolio.experience.filter(entry => entry.group === "community");
@@ -67,6 +68,18 @@ export function Experience() {
             <h2 className="career-group">Leadership & community</h2>
             <Timeline entries={community}/>
           </>}
+        </div>
+      </section>}
+      {!!funding.length && <section id="funding-impact" className="career funding-history" aria-labelledby="funding-heading">
+        <div className="career-inner">
+          <TimelineReveal>
+            <header className="career-heading">
+              <p className="about-label">Funding &amp; impact</p>
+              <h2 id="funding-heading">Ideas backed.<br/><em>Communities supported.</em></h2>
+              <p>Lolos Pendanaan DPPM BIMA · Mahasiswa Berdampak · Program Aksara Mahasiswa 2026</p>
+            </header>
+          </TimelineReveal>
+          <Timeline entries={funding}/>
         </div>
       </section>}
       {!!portfolio.speaking.length && <section id="panggung" className="career stage-history" aria-labelledby="stage-heading">
