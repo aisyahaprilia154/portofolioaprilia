@@ -722,9 +722,9 @@ export const portfolio: Portfolio = {
       "title": "Certificate of Appreciation",
       "photo": "/images/certificates/osis-appreciation.webp",
       "issuer": "SMKN 2 Semarang",
-      "issued": "January 2021",
-      "expired": "January 2023",
-      "detail": "Creative content creation and social media marketing."
+      "issued": "January 4, 2023",
+      "credentialId": "006/421.6/I/2022",
+      "detail": "Recognition for service in the Arts Appreciation and Creation division of the SMKN 2 Semarang student council (OSIS), 2021/2022."
     }
   ],
   "awards": [
