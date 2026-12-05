@@ -185,7 +185,7 @@ export const portfolio: Portfolio = {
     {
       "id": "teaching",
       "title": "Tutor & Teacher",
-      "description": "Teaching, tutoring, and helping learners develop their understanding.",
+      "description": "Private home-visit tutoring for kindergarten and primary school learners. Open to new teaching and tutoring opportunities.",
       "tools": ["Teaching", "Tutoring", "Learning support"],
       "link": {"label": "View my teaching experience", "url": "#experience-tutor-teacher"}
     },
@@ -250,9 +250,9 @@ export const portfolio: Portfolio = {
     {
       "id": "tutor-teacher",
       "group": "teaching",
-      "organization": "",
+      "organization": "Private home-visit tutoring",
       "role": "Tutor & Teacher",
-      "contributions": ["Supporting learners through teaching and tutoring."],
+      "contributions": ["I provide private home-visit tutoring for kindergarten and primary school students, supporting their learning through individual sessions. I am also open to new teaching and tutoring opportunities."],
       "skills": ["Teaching", "Tutoring", "Communication"]
     },
     {
