@@ -419,7 +419,7 @@ export const portfolio: Portfolio = {
     },
     {
       "id": "aksara-mahasiswa-2026",
-      "group": "funding",
+      "group": "community",
       "organization": "BEM Fakultas Teknik Universitas Diponegoro",
       "role": "Information & Communication Division · Aksara Mahasiswa 2026",
       "unit": "Lolos Pendanaan DPPM BIMA · Mahasiswa Berdampak",
