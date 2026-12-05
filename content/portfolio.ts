@@ -418,6 +418,19 @@ export const portfolio: Portfolio = {
       ]
     },
     {
+      "id": "aksara-mahasiswa-2026",
+      "group": "community",
+      "organization": "BEM Fakultas Teknik Universitas Diponegoro",
+      "role": "Information & Communication Division · Aksara Mahasiswa 2026",
+      "unit": "Lolos Pendanaan DPPM BIMA · Mahasiswa Berdampak",
+      "location": "Jragung Village, Demak, Central Java",
+      "contributions": [
+        "Part of Program Aksara Mahasiswa 2026, selected for DPPM BIMA Mahasiswa Berdampak funding. I contributed through the Information & Communication Division.",
+        "The program focused on strengthening the corn value chain through post-harvest technology and developing agro-educational tourism based on local potential in Jragung Village."
+      ],
+      "photos": ["/images/experience/aksara-2026-team.webp", "/images/experience/aksara-2026-program.webp", "/images/experience/aksara-2026-infokom.webp"]
+    },
+    {
       "id": "pm-info",
       "group": "community",
       "organization": "BEM Fakultas Teknik Universitas Diponegoro",
