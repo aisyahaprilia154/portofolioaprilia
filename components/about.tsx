@@ -2,11 +2,11 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, ChevronDown, Camera, CodeXml, Download, Mic, Users } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Camera, CodeXml, Download, Mic, Users, BookOpen } from "lucide-react";
 import { credentials, portfolio } from "../content/portfolio";
 import { AboutReveal, RoleStack } from "./role-stack";
 
-const icons = { tech: CodeXml, community: Users, stage: Mic, fashion: Camera };
+const icons = { tech: CodeXml, community: Users, stage: Mic, fashion: Camera, teaching: BookOpen };
 
 function localResume(url?: string) {
   if (!url?.startsWith("/") || !url.toLowerCase().endsWith(".pdf")) return;

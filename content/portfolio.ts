@@ -42,7 +42,7 @@ export type SkillGroup = {
 };
 
 export type ProfileRole = { id: string; title: string; context: string };
-type Focus = Source & { id: "tech" | "community" | "stage" | "fashion"; detail: string };
+type Focus = Source & { id: "tech" | "community" | "stage" | "fashion" | "teaching"; detail: string };
 
 export type TimelineEntry = {
   id: string;
@@ -119,6 +119,12 @@ export const portfolio: Portfolio = {
   ],
   "focus": [
     {
+      "id": "teaching",
+      "label": "Tutor & Teacher",
+      "detail": "Private home-visit tutoring",
+      "url": "#experience-tutor-teacher"
+    },
+    {
       "id": "tech",
       "label": "Technology",
       "detail": "Computer Engineering",
@@ -139,7 +145,7 @@ export const portfolio: Portfolio = {
     {
       "id": "community",
       "label": "Community",
-      "detail": "Team Leader · SugarBridge",
+      "detail": "Leadership & Organization",
       "url": "#experience-sugarbridge-lead"
     }
   ],
@@ -304,6 +310,7 @@ export const portfolio: Portfolio = {
     },
     {
       "id": "arsip",
+      "photos": ["/images/experience/library-outreach.webp", "/images/experience/library-internship.webp"],
       "links": [{"label": "View internship certificate", "url": "/documents/archives-library-internship-certificate.pdf"}],
       "group": "industry",
       "organization": "Dinas Kearsipan dan Perpustakaan Provinsi Central Java",
