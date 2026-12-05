@@ -99,7 +99,7 @@ type Portfolio = {
 export const portfolio: Portfolio = {
   "name": "Aisyah Apriliani Putri",
   "nickname": "Aprilia",
-  "headline": "Computer Engineering · MC & Moderator · Model & Muse",
+  "headline": "Computer Engineering · MC & Moderator · Model & Muse · Tutor & Teacher",
   "bio": [
     "I’m a passionate software engineering enthusiast, I’m a vocational high school graduate specializing in software engineering. Proficient in various programming languages and deeply understand the intricacies of IT. Currently pursuing a degree in computer engineering at Diponegoro University. Eager to enhance my skills and knowledge to drive innovation and collaborate on impactful projects in the ever-evolving tech industry. Let's connect and explore opportunities to make a difference together!"
   ],

@@ -9,7 +9,7 @@ export function Expertise({ groups }: { groups: SkillGroup[] }) {
         <p className="about-label">Different roles. One Aprilia.</p>
         <h2 id="skills-heading">Find me <em>as your…</em></h2>
         <p className="expertise-intro-copy">Choose a role to explore the work and experiences behind it.</p>
-        <p className="expertise-identity">Computer Engineering Undergraduate · Diponegoro University<br/>Former SSC-ICT Intern · Pertamina Patra Niaga<br/>APTI Software Engineering Certificate<br/>MC &amp; Moderator · Beauty &amp; Fashion</p>
+        <p className="expertise-identity">Computer Engineering Undergraduate at Diponegoro University | Ex-Intern PT Pertamina Patra Niaga | Certificate of Competence in Software Engineering (APTI) | MC &amp; Moderator | Beauty &amp; Fashion | Tutor &amp; Teacher</p>
       </div>
       <div className="role-path-list">
         {groups.map((group,i)=><a className="role-path" href={group.link?.url} key={group.id}>
