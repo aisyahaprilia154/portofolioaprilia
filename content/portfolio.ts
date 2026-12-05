@@ -34,7 +34,7 @@ type ProfileEntry = {
   certificate?: string;
 };
 export type SkillGroup = {
-  id: "web" | "gis" | "media" | "speaking" | "community" | "fashion";
+  id: "web" | "gis" | "media" | "speaking" | "community" | "fashion" | "teaching";
   title: string;
   description: string;
   tools: string[];
@@ -86,7 +86,7 @@ type Portfolio = {
   resume?: string;
   social: Source[];
   skills: SkillGroup[];
-  experience: (TimelineEntry & {group: "industry" | "community"})[];
+  experience: (TimelineEntry & {group: "industry" | "community" | "teaching"})[];
   speaking: TimelineEntry[];
   creative: TimelineEntry[];
   education: ProfileEntry[];
@@ -183,6 +183,13 @@ export const portfolio: Portfolio = {
   ],
   "skills": [
     {
+      "id": "teaching",
+      "title": "Tutor & Teacher",
+      "description": "Teaching, tutoring, and helping learners develop their understanding.",
+      "tools": ["Teaching", "Tutoring", "Learning support"],
+      "link": {"label": "View my teaching experience", "url": "#experience-tutor-teacher"}
+    },
+    {
       "id": "web",
       "title": "Computer Engineering",
       "description": "Computer Engineering undergraduate at Diponegoro University, former SSC-ICT intern at Pertamina Patra Niaga, and recipient of an APTI Software Engineering competency certificate.",
@@ -240,6 +247,14 @@ export const portfolio: Portfolio = {
     }
   ],
   "experience": [
+    {
+      "id": "tutor-teacher",
+      "group": "teaching",
+      "organization": "",
+      "role": "Tutor & Teacher",
+      "contributions": ["Supporting learners through teaching and tutoring."],
+      "skills": ["Teaching", "Tutoring", "Communication"]
+    },
     {
       "id": "pertamina",
       "group": "industry",

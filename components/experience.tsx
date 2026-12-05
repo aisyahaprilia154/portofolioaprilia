@@ -19,7 +19,7 @@ function Timeline({ entries, compact = false }: { entries: TimelineEntry[]; comp
                   <h3>{entry.role}{compact ? " · " + entry.organization : ""}</h3>
                   {entry.kind && <span>{entry.kind}</span>}
                 </div>
-                <p className="timeline-organization">{entry.organization}</p>
+                {entry.organization && <p className="timeline-organization">{entry.organization}</p>}
                 {entry.unit && <p className="timeline-unit">{entry.unit}</p>}
                 {entry.location && <p className="timeline-location">{entry.location}</p>}
                 {entry.contributions?.length === 1 && <p className="timeline-story">{entry.contributions[0]}</p>}
@@ -44,6 +44,7 @@ function Timeline({ entries, compact = false }: { entries: TimelineEntry[]; comp
 }
 
 export function Experience() {
+  const teaching = portfolio.experience.filter(entry => entry.group === "teaching");
   const industry = portfolio.experience.filter(entry => entry.group === "industry");
   const community = portfolio.experience.filter(entry => entry.group === "community");
   return (
@@ -58,6 +59,10 @@ export function Experience() {
             </header>
           </TimelineReveal>
           {!!industry.length && <Timeline entries={industry}/>}
+          {!!teaching.length && <>
+            <h2 className="career-group">Teaching & tutoring</h2>
+            <Timeline entries={teaching}/>
+          </>}
           {!!community.length && <>
             <h2 className="career-group">Leadership & community</h2>
             <Timeline entries={community}/>
